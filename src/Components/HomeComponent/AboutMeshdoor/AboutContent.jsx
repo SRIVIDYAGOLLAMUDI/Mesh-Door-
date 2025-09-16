@@ -5,6 +5,24 @@ import { motion } from "framer-motion";
 const MdContent = () => {
   return (
     <section className="py-18 px-6 md:px-16 lg:px-28 bg-gradient-to-r from-white to-[#94fbf6]">
+
+      
+{/*  StylishText */}
+    <div className="flex items-center justify-center h-screen ">
+      <h1
+        className="text-4xl md:text-6xl text-pink-800  text-center leading-snug"
+        style={{
+          fontFamily: "'Cinzel', serif",
+          textShadow: "2px 2px 6px rgba(0,0,0,0.8)",
+          WebkitTextStroke: "1.5px #fff", 
+        }}
+      >
+        Premium Mesh ... <br />
+        Door Solutions <br />
+        Mesh Windows
+      </h1>
+    </div>
+  
       <div className="grid grid-cols-1 md:grid-cols-2 gap-10 items-center font-['Inter']">
 
         {/* Left Content */}
